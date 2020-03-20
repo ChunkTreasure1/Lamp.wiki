@@ -8,5 +8,4 @@ The entity can be created using this code:
 
 `#include <Lamp/Level/LevelSystem.h>`
 `...`
-
 `IEntity* pEnt = Lamp::LevelSystem::GetCurrentLevel()->GetEntityManager().Create;`
