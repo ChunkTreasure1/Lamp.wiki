@@ -6,7 +6,7 @@ An entity in Lamp is what every dynamic object is made of, such as the player or
 #### Creation
 The entity can be created using this code:
 
-`#include <Lamp/Level/LevelSystem.h>
-...
+`#include <Lamp/Level/LevelSystem.h>`
+`...`
 
-IEntity* pEnt = Lamp::LevelSystem::GetCurrentLevel()->GetEntityManager().Create;`
+`IEntity* pEnt = Lamp::LevelSystem::GetCurrentLevel()->GetEntityManager().Create;`
