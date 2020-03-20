@@ -16,7 +16,7 @@ To extend the behavior of the entity, [components](https://github.com/SGS-Ivar/L
 There are a couple of methods in entity to handle [components](https://github.com/SGS-Ivar/Lamp/wiki/Component).
 
 ### Removal
-Entities are currently being removed be getting the current EntityManager.
+Entities are currently being removed by getting the current EntityManager.
 To remove an entity use this:
 ```cpp
 bool worked = Lamp::LevelSystem::GetCurrentLevel()->GetEntityManager().Remove(pEntity);
