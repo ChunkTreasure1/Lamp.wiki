@@ -1,5 +1,3 @@
-# Entity
-
 ## What is it?
 An entity in Lamp is what every dynamic object is made of, such as the player or an enemy
 
@@ -14,7 +12,7 @@ IEntity* pEnt = Lamp::LevelSystem::GetCurrentLevel()->GetEntityManager().Create(
 ```
 
 This entity will only contain basic transformations: position, rotation, and scale.
-To extend the behaviour of the entity, [components](https://github.com/SGS-Ivar/Lamp/wiki/Component) must be created.
+To extend the behavior of the entity, [components](https://github.com/SGS-Ivar/Lamp/wiki/Component) must be created.
 There are a couple of methods in entity to handle components.
 
 ### Removal
