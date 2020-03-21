@@ -2,7 +2,7 @@
 There are quite a few events, below will follow a list of them and a short description of them.
 
 * WindowClose
-  qefwf
+  * fewfw
 * WindowResize
 * WindowFocus
 * WindowMoved
