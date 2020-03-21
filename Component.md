@@ -12,6 +12,12 @@ In the initialize method you can, for example, add new components to the entity,
 In conclusion, the initialize method is where the component start and where you should start.
 
 ### Update
+The update method gets called every frame and is where you should update your component, it looks like this:
+```cpp
+virtual void Update(Timestep ts) override;
+```
+The update method gives you the variable ```ts``` which is how much time which has elapsed since the last update.
+In the update method, you can handle input, handle movement and so on.
 
 ### OnEvent
 
