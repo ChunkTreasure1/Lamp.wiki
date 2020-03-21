@@ -59,3 +59,4 @@ Is being deprecated
 ```cpp
 virtual void SetProperty(Lamp::ComponentProperty& prop, void* pData) override;
 ```
+
