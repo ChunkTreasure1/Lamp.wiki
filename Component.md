@@ -18,6 +18,21 @@ virtual void Initialize() override;
 In the initialize method you can, for example, add new components to the entity, you can set positions and so on.
 In conclusion, the initialize method is where the component start and where you should start.
 
+In initialize, you should also define which variables are exposed to the editor, and also be saved.
+This is being done like this:
+```cpp
+SetComponentProperties
+({
+	{ PropertyType::String, "Path", static_cast<void*>(&m_Path) },
+	{ PropertyType::Color, "Texture Tint", static_cast<void*>(&m_TextureTint) }
+});
+```
+This:
+```cpp
+{ PropertyType::Type, "Name", static_cast<void*>(&m_Data) },
+```
+Should be used to define a variable, where they are: the type of data, the name of the data and the data itself respectivly. More about component properties [here](https://github.com/SGS-Ivar/Lamp/wiki/ComponentProperties) 
+
 ### Update
 The update method gets called every frame and is where you should update your component, it looks like this:
 ```cpp
