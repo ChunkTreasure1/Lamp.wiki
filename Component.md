@@ -1,7 +1,14 @@
 ## Creation
 Creating a component can be quite some work, however, using [this](https://github.com/SGS-Ivar/Lamp/releases/) 
 you can download and install an item template for visual studio.
-Below I will talk through the different abstract methods.
+Below I will talk through the different abstract methods:
+```cpp
+virtual void Initialize() override;
+virtual void Update(Lamp::Timestep someTS) override;
+virtual void OnEvent(Lamp::Event& someE) override;
+virtual void Draw() override;
+virtual void SetProperty(Lamp::ComponentProperty& someProp, void* someData) override;
+```
 
 ### Initialize
 The initialize method is called once the component has been created and is ready to be used. It looks like this:
