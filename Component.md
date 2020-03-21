@@ -31,7 +31,7 @@ This:
 ```cpp
 { PropertyType::Type, "Name", static_cast<void*>(&m_Data) },
 ```
-Should be used to define a variable, where they are: the type of data, the name of the data and the data itself respectivly. More about component properties [here](https://github.com/SGS-Ivar/Lamp/wiki/ComponentProperties) 
+Should be used to define a variable, where they are: the type of data, the name of the data and the data itself respectivly. More about component properties [here](https://github.com/SGS-Ivar/Lamp/wiki/Component-properties) 
 
 ### Update
 The update method gets called every frame and is where you should update your component, it looks like this:
