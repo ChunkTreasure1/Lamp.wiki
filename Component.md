@@ -32,6 +32,15 @@ The event method can be used for a lot of things, checking input, collisions, ap
 virtual void OnEvent(Lamp::Event& e) override;
 ```
 OnEvent gives you a general event which is later dispatched to other methods, more about events [here](https://github.com/SGS-Ivar/Lamp/wiki/Events/).
+
 ### Draw
+In draw you can define your on draw logic for the component, this is useful if you, for example, wants to draw two different sprites that should behave differently. It looks like this:
+```cpp
+virtual void Draw() override;
+```
 
 ### SetProperty
+Is being deprecated
+```cpp
+virtual void SetProperty(Lamp::ComponentProperty& prop, void* pData) override;
+```
