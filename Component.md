@@ -4,10 +4,10 @@ you can download and install an item template for visual studio.
 Below I will talk through the different abstract methods:
 ```cpp
 virtual void Initialize() override;
-virtual void Update(Lamp::Timestep someTS) override;
-virtual void OnEvent(Lamp::Event& someE) override;
+virtual void Update(Lamp::Timestep ts) override;
+virtual void OnEvent(Lamp::Event& e) override;
 virtual void Draw() override;
-virtual void SetProperty(Lamp::ComponentProperty& someProp, void* someData) override;
+virtual void SetProperty(Lamp::ComponentProperty& prop, void* pData) override;
 ```
 
 ### Initialize
@@ -27,7 +27,11 @@ The update method gives you the variable ```ts``` which is how much time which h
 In the update method, you can handle input, handle movement and so on.
 
 ### OnEvent
-
+The event method can be used for a lot of things, checking input, collisions, application changes and so on. It looks like this:
+```cpp
+virtual void OnEvent(Lamp::Event& e) override;
+```
+OnEvent gives you a general event which is later dispatched to other methods, more about events [here](https://github.com/SGS-Ivar/Lamp/wiki/Events/).
 ### Draw
 
 ### SetProperty
