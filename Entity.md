@@ -8,7 +8,7 @@ An empty entity can be created using this code:
 #include <Lamp/Level/LevelSystem.h>
 ...
 
-IEntity* pEnt = Lamp::LevelSystem::GetCurrentLevel()->GetEntityManager().Create();
+IEntity* pEnt = Lamp::EntityManager::Get->Create();
 ```
 
 This entity will only contain basic transformations: position, rotation, and scale.
@@ -19,7 +19,7 @@ There are a couple of methods in entity to handle [components](https://github.co
 Entities are currently being removed by getting the current EntityManager.
 To remove an entity use this:
 ```cpp
-bool worked = Lamp::LevelSystem::GetCurrentLevel()->GetEntityManager().Remove(pEntity);
+bool removed = Lamp::EntityManager::Get->Remove(pEntity);
 ```
 This will remove the entity and remove all of it's [components](https://github.com/SGS-Ivar/Lamp/wiki/Component).
 
