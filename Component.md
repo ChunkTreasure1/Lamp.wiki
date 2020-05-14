@@ -7,7 +7,6 @@ virtual void Initialize() override;
 virtual void Update(Lamp::Timestep ts) override;
 virtual void OnEvent(Lamp::Event& e) override;
 virtual void Draw() override;
-virtual void SetProperty(Lamp::ComponentProperty& prop, void* pData) override;
 ```
 
 ### Initialize
