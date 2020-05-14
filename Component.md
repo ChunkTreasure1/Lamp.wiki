@@ -54,9 +54,3 @@ In draw you can define your on draw logic for the component, this is useful if y
 virtual void Draw() override;
 ```
 
-### SetProperty
-Is being deprecated
-```cpp
-virtual void SetProperty(Lamp::ComponentProperty& prop, void* pData) override;
-```
-
