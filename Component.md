@@ -4,9 +4,7 @@ you can download and install an item template for visual studio.
 Below I will talk through the different abstract methods:
 ```cpp
 virtual void Initialize() override;
-virtual void Update(Lamp::Timestep ts) override;
 virtual void OnEvent(Lamp::Event& e) override;
-virtual void Draw() override;
 ```
 
 ### Initialize
@@ -32,24 +30,10 @@ This:
 ```
 Should be used to define a variable, where they are: the type of data, the name of the data and the data itself respectivly. More about component properties [here](https://github.com/SGS-Ivar/Lamp/wiki/Component-properties) 
 
-### Update
-The update method gets called every frame and is where you should update your component, it looks like this:
-```cpp
-virtual void Update(Lamp::Timestep ts) override;
-```
-The update method gives you the variable ```ts``` which is how much time which has elapsed since the last update.
-In the update method, you can handle input, handle movement and so on.
-
 ### OnEvent
 The event method can be used for a lot of things, checking input, collisions, application changes and so on. It looks like this:
 ```cpp
 virtual void OnEvent(Lamp::Event& e) override;
 ```
 OnEvent gives you a general event which is later dispatched to other methods, more about events [here](https://github.com/SGS-Ivar/Lamp/wiki/Events/).
-
-### Draw
-In draw you can define your on draw logic for the component, this is useful if you, for example, wants to draw two different sprites that should behave differently. It looks like this:
-```cpp
-virtual void Draw() override;
-```
 
