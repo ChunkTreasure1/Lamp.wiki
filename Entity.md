@@ -47,5 +47,20 @@ if(Ref<Component> pComp = m_pEntity->GetComponent<Component>())
 This way you check if the returned [component](https://github.com/SGS-Ivar/Lamp/wiki/Component) is nullptr or not.
 
 ## Functions
+Where [] is output and () is input.
 
-> > fef
+### Getters
+* GetComponents ```[std::vector<Ref<EntityComponent>>]``` 
+* GetPosition ```[const glm::vec3&]```
+* GetRotation ```[const glm::vec3&]```
+* GetScale ```[const glm::vec3&]```
+* GetName ```[const std::string&]```
+* GetModelMatrix ```[glm::mat4&]```
+* GetPhysicalEntity ```[Ref<PhysicalEntity>&]```
+
+### Setters
+* SetPosition ```[void] (const glm::vec3&)```
+* SetRotation ```[void] (const glm::vec3&)```
+* SetScale ```[void] (const glm::vec3&)```
+* SetName ```[void] (const std::string&)```
+* SetModelMatrix ```[void] (const glm::mat4&)```
