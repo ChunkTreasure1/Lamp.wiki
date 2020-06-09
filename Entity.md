@@ -28,14 +28,14 @@ A component can be added to an entity using:
 ```cpp
 Ref<Component> pComp = m_pEntity->GetOrCreateComponent<Component>();
 ```
-This will create and return created component. Also if the [component](https://github.com/SGS-Ivar/Lamp/wiki/Component) already exists it will only return it,
+This will create and return the created component. Also if the [component](https://github.com/SGS-Ivar/Lamp/wiki/Component) already exists it will only return it,
 as the name implies.
 
 If you simply want to get a component use:
 ```cpp
 Ref<Component> pComp = m_pEntity->GetComponent<Component>();
 ```
-This will return the [component](https://github.com/SGS-Ivar/Lamp/wiki/Component) if it exists, otherwise it will return nullptr.
+This will return the [component](https://github.com/SGS-Ivar/Lamp/wiki/Component) if it exists, otherwise, it will return nullptr.
 
 You can use both of these like this:
 ```cpp
@@ -50,17 +50,29 @@ This way you check if the returned [component](https://github.com/SGS-Ivar/Lamp/
 Where [] is output and () is input.
 
 ### Getters
-* GetComponents ```[std::vector<Ref<EntityComponent>>]``` 
+* GetComponents ```[std::vector<Ref<EntityComponent>>]```
+  * Returns an std::vector of all the components the entity currently has.
 * GetPosition ```[const glm::vec3&]```
+  * Returns a glm::vec3 of the entity's current position.
 * GetRotation ```[const glm::vec3&]```
+  * Returns a glm::vec3 of the entity's current rotation.
 * GetScale ```[const glm::vec3&]```
+  * Returns a glm::vec3 of the entity's current scale.
 * GetName ```[const std::string&]```
+  * Returns the name of the entity.
 * GetModelMatrix ```[glm::mat4&]```
+  * Returns the entity's current model matrix.
 * GetPhysicalEntity ```[Ref<PhysicalEntity>&]```
+  * Returns the physical entity which is associated with this entity
 
 ### Setters
 * SetPosition ```[void] (const glm::vec3&)```
+  * Sets the entity's position.
 * SetRotation ```[void] (const glm::vec3&)```
+  * Sets the entity's rotation.
 * SetScale ```[void] (const glm::vec3&)```
+  * Sets the entity's scale.
 * SetName ```[void] (const std::string&)```
+  * Sets the entity's name.
 * SetModelMatrix ```[void] (const glm::mat4&)```
+  * Sets the entity's model matrix.
