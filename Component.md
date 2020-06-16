@@ -42,12 +42,12 @@ Where [] is output and () is input
 
 ### Getters
 * GetOwner ```[Entity*]```
- * Returns the entity which owns the component.
+  * Returns the entity which owns the component.
 * GetComponentProperties ```[ComponentProperties&]```
- * Returns the components properties making them available to edit.
+  * Returns the components properties making them available to edit.
 * GetName ```[const std::string&]```
- * Returns the name of the component.
+  * Returns the name of the component.
 
 ### Setters
 * SetComponentProperties ```(const ComponentProperties&)```
- * Sets the components properties to the provided ones.
+  * Sets the components properties to the provided ones.
