@@ -37,3 +37,17 @@ virtual void OnEvent(Lamp::Event& e) override;
 ```
 OnEvent gives you a general event which is later dispatched to other methods, more about events [here](https://github.com/SGS-Ivar/Lamp/wiki/Events/).
 
+## Functions
+Where [] is output and () is input
+
+### Getters
+* GetOwner ```[Entity*]```
+ * Returns the entity which owns the component.
+* GetComponentProperties ```[ComponentProperties&]```
+ * Returns the components properties making them available to edit.
+* GetName ```[const std::string&]```
+ * Returns the name of the component.
+
+### Setters
+* SetComponentProperties ```(const ComponentProperties&)```
+ * Sets the components properties to the provided ones.
