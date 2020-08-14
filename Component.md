@@ -20,13 +20,13 @@ This is being done like this:
 ```cpp
 SetComponentProperties
 ({
-	{ PropertyType::String, "Path", static_cast<void*>(&m_Path) },
-	{ PropertyType::Color, "Texture Tint", static_cast<void*>(&m_TextureTint) }
+	{ PropertyType::String, "Path", RegisterData(&m_Path) },
+	{ PropertyType::Color, "Texture Tint", RegisterData(&m_TextureTint) }
 });
 ```
 This:
 ```cpp
-{ PropertyType::Type, "Name", static_cast<void*>(&m_Data) },
+{ PropertyType::Type, "Name", RegisterData(&m_Data) },
 ```
 Should be used to define a variable, where they are: the type of data, the name of the data and the data itself respectivly. More about component properties [here](https://github.com/SGS-Ivar/Lamp/wiki/Component-properties) 
 
