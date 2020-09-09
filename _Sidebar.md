@@ -11,3 +11,5 @@
 * [Rendering](https://github.com/ChunkTreasure1/Lamp/wiki/Rendering)
 
 ### Classes
+* [Application](https://github.com/ChunkTreasure1/Lamp/wiki/Application)
+* [Window](https://github.com/ChunkTreasure1/Lamp/wiki/Window)
