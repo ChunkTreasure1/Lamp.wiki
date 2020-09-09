@@ -13,3 +13,4 @@
 ### Classes
 * [Application](https://github.com/ChunkTreasure1/Lamp/wiki/Application)
 * [Window](https://github.com/ChunkTreasure1/Lamp/wiki/Window)
+* [GameBase](https://github.com/ChunkTreasure1/Lamp/wiki/)
