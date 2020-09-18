@@ -5,10 +5,10 @@ An entity in Lamp is what every dynamic object is made of, such as the player or
 An empty entity can be created using this code:
 
 ```cpp
-#include <Lamp/Level/LevelSystem.h>
+#include <Lamp/Objects/Entity/Entity.h>
 ...
 
-Entity* pEnt = Lamp::EntityManager::Get->Create();
+Entity* pEnt = Lamp::Entity::Create();
 ```
 
 This entity will only contain basic transformations: position, rotation, and scale.
@@ -16,10 +16,10 @@ To extend the behavior of the entity, [components](https://github.com/SGS-Ivar/L
 There are a couple of methods in entity to handle [components](https://github.com/SGS-Ivar/Lamp/wiki/Component).
 
 ### Removal
-Entities are currently being removed by getting the current EntityManager.
+Entities are currently being removed by calling destroy on the entity itself.
 To remove an entity use this:
 ```cpp
-bool removed = Lamp::EntityManager::Get->Remove(pEntity);
+pEntity->Destroy();
 ```
 This will remove the entity and remove all of it's [components](https://github.com/SGS-Ivar/Lamp/wiki/Component).
 
