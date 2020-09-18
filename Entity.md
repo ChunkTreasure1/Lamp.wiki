@@ -8,7 +8,7 @@ An empty entity can be created using this code:
 #include <Lamp/Objects/Entity/Entity.h>
 ...
 
-Entity* pEnt = Lamp::Entity::Create();
+Entity* pEntity = Lamp::Entity::Create();
 ```
 
 This entity will only contain basic transformations: position, rotation, and scale.
