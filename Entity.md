@@ -52,6 +52,11 @@ bool removed = m_pEntity->RemoveComponent(ComponentPtr);
 ```
 Where ComponentPtr is the actual component object.
 
+You can also use:
+```cpp
+bool removed = m_pEntity->RemoveComponent<Component>();
+```
+
 ## Functions
 Where [] is output and () is input.
 
