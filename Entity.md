@@ -46,6 +46,12 @@ if(Ref<Component> pComp = m_pEntity->GetComponent<Component>())
 ```
 This way you check if the returned [component](https://github.com/SGS-Ivar/Lamp/wiki/Component) is nullptr or not.
 
+To remove a component you use:
+```cpp
+bool removed = m_pEntity->RemoveComponent(ComponentPtr);
+```
+Where ComponentPtr is the actual component object.
+
 ## Functions
 Where [] is output and () is input.
 
